@@ -3,7 +3,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  background-image: linear-gradient(rgba(119, 115, 115, 0.5), rgba(138, 132, 132, 0.5)), url(../img/fondo-1.jpg);
+  background-image: linear-gradient(rgba(119, 115, 115, 0.5), rgba(138, 132, 132, 0.5)), url(../img/fondo-5.jpg);
   background-repeat: no-repeat;
   /* Evita que la foto se repita en mosaico */
   background-size: cover;
