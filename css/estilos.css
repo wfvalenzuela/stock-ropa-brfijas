@@ -89,7 +89,8 @@ header {
 
 footer {
   width: 100%;
-  background-color: rgb(224, 218, 218);
+  background-color: rgb(130, 156, 98);
+  color: white;
   text-align: center;
   padding: 20px;
 }
@@ -142,13 +143,13 @@ footer .btn {
 }
 
 .btn-primary {
-  background-color: rgb(243, 194, 53);
-  border-color: rgb(243, 194, 53);
+  background-color: rgb(246, 216, 128);
+  border-color: rgb(108, 150, 56);
   color: black;
 }
 
 .btn-primary:hover {
-  background-color: rgb(108, 150, 56);
+  background-color: rgb(163, 223, 90);
   border-color: rgb(108, 150, 56);
   color: white;
 }
